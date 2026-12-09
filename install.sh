@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Scythe installer.
 #
-#   curl -fsSL https://raw.githubusercontent.com/DarkEden-coding/Scythe-Spaghetti-detection/master/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/ElliotScully/Scythe-Spaghetti-detection/master/install.sh | bash
 #
 # Installs the newest release as a systemd service, then prints the address
 # of the web setup. Run it as the user that runs Klipper (not root); it asks
@@ -15,7 +15,7 @@
 #   --purge          with --uninstall, also delete the install directory
 set -euo pipefail
 
-REPO="https://github.com/DarkEden-coding/Scythe-Spaghetti-detection.git"
+REPO="https://github.com/ElliotScully/Scythe-Spaghetti-detection.git"
 PRIMARY_BRANCH="master"
 SERVICE="scythe"
 HELPER_DIR="/usr/local/lib/scythe"

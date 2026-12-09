@@ -1,7 +1,7 @@
 # Development
 
 ```bash
-git clone https://github.com/DarkEden-coding/Scythe-Spaghetti-detection.git
+git clone https://github.com/ElliotScully/Scythe-Spaghetti-detection.git
 cd Scythe-Spaghetti-detection
 uv venv && uv pip install -r requirements-dev.txt
 python -m src download-model
@@ -13,7 +13,7 @@ ruff check src tools tests
 To try a branch on a real printer, run the installer with `--ref`:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/DarkEden-coding/Scythe-Spaghetti-detection/master/install.sh | bash -s -- --ref my-branch
+curl -fsSL https://raw.githubusercontent.com/ElliotScully/Scythe-Spaghetti-detection/master/install.sh | bash -s -- --ref my-branch
 ```
 
 ## Layout
