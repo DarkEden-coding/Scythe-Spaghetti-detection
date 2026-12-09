@@ -9,7 +9,7 @@ description = "Self-hosted 3D printer spaghetti detection for Moonraker printers
 readme = "readme.md"
 requires-python = ">=3.11"
 license = { text = "MIT" }
-authors = [{ name = "DarkEden-coding", email = "darkedenc9@gmail.com" }]
+authors = [{ name = "ElliotScully", email = "darkedenc9@gmail.com" }]
 keywords = ["3d-printing", "klipper", "moonraker", "yolo", "spaghetti-detection"]
 classifiers = [
     "Development Status :: 3 - Alpha",
@@ -48,8 +48,8 @@ dev = [
 scythe = "src.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/DarkEden-coding/Scythe-Spaghetti-detection"
-Issues = "https://github.com/DarkEden-coding/Scythe-Spaghetti-detection/issues"
+Homepage = "https://github.com/ElliotScully/Scythe-Spaghetti-detection"
+Issues = "https://github.com/ElliotScully/Scythe-Spaghetti-detection/issues"
 
 [tool.setuptools.packages.find]
 include = ["src*", "tools*"]

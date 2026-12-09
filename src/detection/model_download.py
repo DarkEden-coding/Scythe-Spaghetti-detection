@@ -18,7 +18,7 @@ from src.errors import DetectorError
 log = logging.getLogger(__name__)
 
 MODEL_URL = (
-    "https://github.com/DarkEden-coding/Scythe-Spaghetti-detection/releases/download/"
+    "https://github.com/ElliotScully/Scythe-Spaghetti-detection/releases/download/"
     "model-v1/largeModel.onnx"
 )
 MODEL_SHA256 = "cecf6922c556db402b37cd8a84d79c9678256f6e2c76ee6d4167dcf39f07e532"
